@@ -1,0 +1,2 @@
+PTB Mart is a web-based e-commerce platform designed to provide a simple, fast, and user-friendly online shopping experience. It allows users to browse, search, and purchase a wide range of products such as electronics, accessories, fashion items, and more from a single website.
+The platform features a clean homepage with product listings, a dedicated login page for user access, and a simulated "Buy Now" process. After logging in, users are redirected to the homepage, and they can click on any product to proceed to the purchase page.
