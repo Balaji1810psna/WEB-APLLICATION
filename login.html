@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login - PTB Mart</title>
+  <style>
+    body {
+      background-color: #f0f0f0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .login-box {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      width: 300px;
+      text-align: center;
+    }
+    .login-box input {
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    .login-box button {
+      width: 100%;
+      padding: 10px;
+      background-color: #0f1111;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .message {
+      color: green;
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+  <script>
+    function handleLogin(event) {
+      event.preventDefault();
+      document.getElementById("message").textContent = "Login successful! Redirecting to home page...";
+      
+      // Wait 2 seconds, then go to index.html
+      setTimeout(() => {
+        window.location.href = "index.html";
+
+      }, 2000);
+    }
+  </script>
+</head>
+<body>
+
+  <div class="login-box">
+    <h2>Login to PTB Mart</h2>
+    <form onsubmit="handleLogin(event)">
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+    <div id="message" class="message"></div>
+  </div>
+
+</body>
+</html>

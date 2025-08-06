@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PTB Mart - Online Shopping Platform</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f8f8;
+    }
+    header {
+      background-color: #0f1111;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+    .banner {
+      background: url('https://img.lovepik.com/photo/40008/0007.jpg_wh300.jpg') no-repeat center;
+      background-size: cover;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgb(255, 255, 255);
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .product {
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+    .product p {
+      margin: 0;
+      color: green;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #0f1111;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PTB Mart</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="login.html">Login</a>
+      <a href="#">Cart</a>
+    </nav>
+  </header>
+
+  <div class="banner">
+    Shop Smart, Shop PTB Mart!
+  </div>
+
+ <section class="products">
+  <div class="product">
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSZWWJSI4DwO19e9PvMNzneLA_s0Ul_x2PtL_rywQ6cMiEOX4E_SbC79bQcJnN-5SsIkKJcYGYbikhNQ7rnjZqc40Nxyh3LhHHa7ahgdtoY0zYLnIk13JzY4Q" alt="Product 1">
+    <h3>EAR PHONE</h3>
+    <p>₹499</p>
+    <a href="buy.html"><button>Buy Now</button></a>
+  </div>
+  <div class="product">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQxMWcu-sNGKxYw3tQ_0qUqJVUH7Ysgi80xGwD-okUPWDFS_EB-s9cYwMsJ0s7Z82QVJMl0QsAtJCbQTlyBzBsJKpOa_Uyo" alt="Product 2">
+    <h3>SUN GLASS</h3>
+    <p>₹899</p>
+    <a href="buy.html"><button>Buy Now</button></a>
+  </div>
+  <div class="product">
+    <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg" alt="Product 3">
+    <h3>WATCH</h3>
+    <p>₹1499</p>
+    <a href="buy.html"><button>Buy Now</button></a>
+  </div>
+  <div class="product">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSvLmyJ_1O_Ep_diiPvoc8_1CKYMOROv77jBOtlZXrrXb4XddEjLBfyaThuOLXOO-WKC8Rqu7xdC2lznG2j-tzc_ipfe9xC" alt="Product 4">
+    <h3>SHOE</h3>
+    <p>₹1299</p>
+    <a href="buy.html"><button>Buy Now</button></a>
+  </div>
+</section>
+
+
+  <footer>
+    &copy; 2025 PTB Mart. All rights reserved.
+  </footer>
+
+</body>
+</html>

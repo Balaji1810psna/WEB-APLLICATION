@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Buy Product - PTB Mart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 40px;
+      text-align: center;
+    }
+    .product {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      display: inline-block;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .product img {
+      width: 200px;
+      height: 180px;
+      object-fit: cover;
+    }
+    .product h3 {
+      margin-top: 10px;
+    }
+    .product p {
+      color: green;
+      font-weight: bold;
+    }
+    .buy-btn {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #0f1111;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .buy-btn:hover {
+      background-color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="product">
+    <img src="https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg" alt="Product">
+    <h3>Selected Product</h3>
+    <p>₹1499</p>
+    <button class="buy-btn" onclick="buyProduct()">Confirm Purchase</button>
+  </div>
+
+  <script>
+    function buyProduct() {
+      alert("Thank you for buying from PTB Mart!");
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>
